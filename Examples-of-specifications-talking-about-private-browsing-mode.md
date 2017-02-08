@@ -6,6 +6,12 @@ Some specifications may mention private browsing mode because they add persisten
 
 * list items here...
 
+## Specifications that refer to private browsing mode to say the behavior should be the same there
+
+Some specifications refer to private browsing mode to say that a specific behavior should *not* be different in private browsing mode.
+
+* list items here...
+
 ## Specifications that refer to private browsing mode for other reasons
 
 This is a list of specifications that mention private browsing mode because they want to describe different behavior in private browsing for reasons other than needing to clear persistent storage.
